@@ -1,0 +1,4 @@
+# python -m pip install -r requirements.txt
+fpdf2>=2.7      # 지원동기 PDF 만들기 (to_pdf.py)
+Pillow>=10.0    # 이미지 공고 내려받아 자르기·OCR 전처리 (imgpost.py, ocr_post.py)
+pymupdf>=1.24   # 만든 PDF 다시 읽기 (to_saramin.py)
